@@ -1,0 +1,4 @@
+* Key Bindings
+
+See the [[info:elisp#Key Binding Conventions][Key Binding Conventions]] section of the GNU Emacs Lisp Reference Manual.
+
