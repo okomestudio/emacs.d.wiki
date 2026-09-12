@@ -65,6 +65,7 @@ The list of Emacs packages to potentially check out:
 - [[https://github.com/llcc/org-table-highlight][org-table-highlight]] - Highlight Org-mode table columns and rows using colored overlays
 - [[https://github.com/takaxp/org-tree-slide][org-tree-slide]] - A presentation tool for org-mode based on the visibility of outline tree
 - [[https://github.com/chenyanming/shrface][shrface]] - Extend eww/nov with org-mode features, archive web pages to org files with shr
+- [[https://github.com/awth13/org-appear][org-appear]] - Toggle visibility of hidden Org mode element parts upon entering and leaving an element (an alternative to org-expose-emphasis-markers)
 
 ** Programming
 
