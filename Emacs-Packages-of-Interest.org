@@ -54,6 +54,7 @@ The list of Emacs packages to potentially check out:
 ** Optimization
 
 - [[https://github.com/jamescherti/compile-angel.el][compile-angel.el]] - Auto byte/native-compile all Elisp files (alternative to: auto-compile)
+- [[https://gitlab.com/koral/gcmh][gcmh]] - A garbage collection strategy (suppress GC while typing + idle delay)
 
 ** Org
 
@@ -97,18 +98,8 @@ The list of Emacs packages to potentially check out:
 - [[https://codeberg.org/divyaranjan/emacs-reader][emacs-reader]] - An all-in-one document reader for all formats, backed by MuPDF
 
 ** Packages used before
-*** all-the-icons
 
-Replaced by =nerd-icons=.
-
-*** direnv
-
-Replaced by =pet=.
-
-*** highlight-indent-guides
-
-Replaced by =indent-bars=.
-
-*** mixed-pitch
-
-Similar results are achieved by fine-tuning custom faces.
+- all-the-icons - Replaced by =nerd-icons=.
+- direnv - Replaced by =pet=.
+- highlight-indent-guides - Replaced by =indent-bars=.
+- mixed-pitch - Similar results are achieved by fine-tuning custom faces.
